@@ -1,3 +1,6 @@
+<!-- disclaimer:standard -->
+> **Disclaimer.** This project is for education and research. It is not investment advice, a research report, or a recommendation or solicitation to buy, sell or hold any security, and it does not consider anyone's objectives, financial situation or risk profile. The author is not registered with the Securities and Exchange Board of India (SEBI) as an Investment Adviser or Research Analyst, and does not manage money or place trades for anyone else. Scores, rankings, signals and AI-generated text come from rules or models that can be wrong, incomplete or delayed. Backtested, paper-traded and simulated results are hypothetical and do not indicate future results. Investments in securities markets are subject to market risks. Consult a SEBI-registered Investment Adviser before making any investment decision. Market data belongs to its providers and is used under their terms for private, non-commercial purposes.
+
 <div align="center">
 
 <img src="docs/assets/hero-banner.svg" alt="StockVista: markets, LSTM estimates and paper trading for India and crypto" width="100%"/>
